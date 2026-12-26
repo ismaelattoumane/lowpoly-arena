@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: lowpoly-arena
+    runtime: docker
+    plan: free
+    region: frankfurt
+    autoDeploy: false

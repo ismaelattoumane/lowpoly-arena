@@ -1,0 +1,15 @@
+[Unit]
+Description=Low Poly Arena - serveur dedie
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=lowpoly
+WorkingDirectory=/opt/lowpoly
+EnvironmentFile=/etc/lowpoly-serveur.conf
+ExecStart=/opt/lowpoly/LowPolyServeur --headless -- --server $OPTIONS
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
