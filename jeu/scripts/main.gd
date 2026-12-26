@@ -24,6 +24,8 @@ const REGISTER_TIMEOUT := 10.0   # un pair connecté qui ne s'inscrit pas est d�
 const CONNECT_TIMEOUT := 12.0
 const WS_CONNECT_WINDOW := 95.0  # salon en ligne : un serveur endormi met ~1 min à se réveiller, on réessaie pendant ce temps
 const DEFAULT_SERVER_NAME := "Low Poly Arena"
+# Salon en ligne par défaut (serveur Render). Un fichier serveur_en_ligne.txt à côté du jeu a la priorité.
+const DEFAULT_ONLINE_URL := "wss://lowpoly-arena-ihx8.onrender.com"
 # Code d'invitation : IPv4 + port codés sur 10 caractères (sans I, O, 0, 1 pour éviter les confusions).
 const CODE_ALPHABET := "ABCDEFGHJKLMNPQRSTUVWXYZ23456789"
 const PHASE_NAMES := ["Échauffement", "Préparation", "En jeu", "Fin de manche", "Fin de match"]
@@ -1261,7 +1263,7 @@ func _load_online_url() -> String:
 				var line := file.get_line().strip_edges()
 				if line != "":
 					return line
-	return ""
+	return DEFAULT_ONLINE_URL
 
 func _on_connect_timeout(token: int) -> void:
 	if connecting and token == connect_token:
