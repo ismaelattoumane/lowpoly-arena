@@ -20,12 +20,12 @@ Une seule personne fait cette installation, **une fois**. Les autres n'ont rien 
 
 ## Installation (≈ 10 minutes)
 1. Crée un compte sur **github.com** et un compte sur **render.com** (vérifie sur leur site si une carte bancaire est demandée).
-2. Sur GitHub : **New repository** (nom au choix, public ou privé), puis **uploading an existing file** et glisse-y **les 4 fichiers de ce
-   dossier** : `Dockerfile`, `render.yaml`, `serveur.gz.part-00`, `serveur.gz.part-01`. Valide (*Commit changes*).
+2. Ce dépôt GitHub contient déjà tout ce qu'il faut (`Dockerfile`, `render.yaml`, `serveur.gz.part-*`) : rien d'autre à préparer.
 3. Sur Render : **New + → Blueprint** → choisis ton dépôt GitHub → **Apply**. Attends la fin du déploiement (quelques minutes).
    Si la région « frankfurt » n'est pas proposée, choisis la plus proche de vos joueurs dans le tableau de bord.
 4. Render te donne une adresse du type `https://lowpoly-arena-xxxx.onrender.com`. **Copie-la.**
-5. Dans le dossier du jeu (à côté de `LowPolyFPS.exe`), ouvre `serveur_en_ligne.txt` et colle l'adresse sur la première ligne.
+5. Dans le dossier du jeu (ou demande-moi d'intégrer l'adresse au jeu pour que le bouton soit présent chez tout le monde)
+   — sinon, dans le dossier du jeu (à côté de `LowPolyFPS.exe`), ouvre `serveur_en_ligne.txt` et colle l'adresse sur la première ligne.
    Renvoie le jeu à tes amis **avec ce fichier** : ils verront un bouton **SALON EN LIGNE** et n'auront qu'à cliquer.
    (Sans le fichier : ils peuvent coller l'adresse dans le champ « Rejoindre ».)
 
